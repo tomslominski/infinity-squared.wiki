@@ -9,7 +9,7 @@
  [1]: http://yourls.org/ "YOURLS"
  [2]: http://formalize.me/ "Formalize"
 
-Not convinced yet? Look at the live demo at [kwl.me][3].
+Not convinced yet? Look at some [Screenshots](https://github.com/tomslominski/infinity-squared/wiki/Screenshots) and the live demo at [kwl.me][3].
 
  [3]: http://kwl.me/ "kwl.me"
 
@@ -21,6 +21,8 @@ Not convinced yet? Look at the live demo at [kwl.me][3].
 
  [6]: https://github.com/tomslominski/infinity-squared/zipball/master ".zip"
  [7]: https://github.com/tomslominski/infinity-squared/tarball/master ".tar.gz"
+
+**[It is vitally important that you install some anti-spam plugins before making your YOURLS installation public](https://github.com/tomslominski/infinity-squared/wiki/Spam)**
 
 ## Upgrade
 
