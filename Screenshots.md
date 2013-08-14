@@ -13,4 +13,4 @@
 ## In another language
 ![translated](http://kwl.me/ss/isq-screenshots/i18n.png)
 
-__Screenshots represent version 1.5__
+_Screenshots represent version 1.5_
