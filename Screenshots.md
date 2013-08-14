@@ -1,11 +1,16 @@
-## Main page
-![main page](http://kwl.me/ss/main-page.png)
+## Home page
+![home page](http://kwl.me/ss/isq-screenshots/home-page.png)
 
-## Shortened
-![shortened](http://kwl.me/ss/shortened.png)
+## A shortened link
+![shortened](http://kwl.me/ss/isq-screenshots/shortened.png)
 
-## Main page on smartphones
-![main page mobile](http://kwl.me/ss/main-page-mobile.png)
+## Home page on smartphones
+![home page mobile](http://kwl.me/ss/isq-screenshots/home-page-mobile.png)
 
-## Shortened on smartphones
-![shortened mobile](http://kwl.me/ss/shortened-mobile.png)
+## A shortened link on smartphones
+![shortened mobile](http://kwl.me/ss/isq-screenshots/shortened-mobile.png)
+
+## In another language
+![translated](http://kwl.me/ss/isq-screenshots/translated.png)
+
+__Screenshots represent version 1.5__
