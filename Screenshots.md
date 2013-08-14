@@ -11,6 +11,6 @@
 ![shortened mobile](http://kwl.me/ss/isq-screenshots/shortened-mobile.png)
 
 ## In another language
-![translated](http://kwl.me/ss/isq-screenshots/translatejd.png)
+![translated](http://kwl.me/ss/isq-screenshots/translated.png)
 
 __Screenshots represent version 1.5__
