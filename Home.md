@@ -4,7 +4,7 @@
 *   Sharers for Facebook, Twitter, Google+ and LinkedIn;
 *   Unified look across all browsers and systems thanks to [Formalize][2];
 *   A fluid interface, meaning the page will look great on all displays and resolutions;
-*   A slightly simplified, resized interface for smartphones.
+*   Internationalisation
 
  [1]: http://yourls.org/ "YOURLS"
  [2]: http://formalize.me/ "Formalize"
