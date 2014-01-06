@@ -1,0 +1,3 @@
+## CSS
+
+You can add your own CSS, which will not be overwritten on upgrade by creating a new file in `public/user-style.css` starting with [version 1.6](https://github.com/tomslominski/infinity-squared/releases). You can then browse CSS properties on the page using your browser's development tools, and add them to this file to replace the default ones provided in your theme. This will allow you to make simple layout and colour changes, but for anything more advanced you will have to fork this theme.
