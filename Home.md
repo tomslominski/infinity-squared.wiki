@@ -6,7 +6,7 @@
 *   A fluid interface, meaning the page will look great on all displays and resolutions;
 *   Internationalisation
 
-![Infinity Squared screenshot](http://kwl.me/ss/isq-screenshots/main-page.png)
+![Infinity Squared screenshot](http://tomslominski.net/wp-content/uploads/2013/11/infinity-squared.png)
 
 Not convinced yet? Look at some more [Screenshots](https://github.com/tomslominski/infinity-squared/wiki/Screenshots) and the live demo at [kwl.me](http://kwl.me).
 
