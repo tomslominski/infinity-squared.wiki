@@ -1,4 +1,4 @@
-As YOURLS is expected to be run privately, it doesn't really have any spam protection. So, if you run a page accessible to everyone, it's very likely to quickly get discovered by automated spammers and be _abused_. This is what happened before I implemented anti-spam measures on [kwl.me](http://kwl.me/).
+As YOURLS is expected to be run privately, it doesn't really have any spam protection. So, if you run a page accessible to everyone, it's very likely to quickly get discovered by automated spammers and be _abused_. This is what happened before I implemented anti-spam measures on one of my shorteners.
 
 ![Spam demo](http://tomslominski.net/wp-content/uploads/2014/01/spam-image.png)
 
