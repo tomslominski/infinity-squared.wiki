@@ -1,6 +1,6 @@
 As YOURLS is expected to be run privately, it doesn't really have any spam protection. So, if you run a page accessible to everyone, it's very likely to quickly get discovered by automated spammers and be _abused_. This is what happened before I implemented anti-spam measures on [kwl.me](http://kwl.me/).
 
-![Spam demo](http://kwl.me/ss/spam-image.png)
+![Spam demo](http://tomslominski.net/wp-content/uploads/2014/01/spam-image.png)
 
 Yup. That's over two million spam URLs that were created before my sys admin alerted me to the issue! So it's essential block this.
 
