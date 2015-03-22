@@ -1,16 +1,13 @@
-## Home page
-![home page](http://kwl.me/ss/isq-screenshots/home-page.png)
+Home page
+---------
+![Home page](http://i.imgur.com/Px1yjGA.png)
 
-## A shortened link
-![shortened](http://kwl.me/ss/isq-screenshots/shortened.png)
+Results page
+------------
+![Results page](http://i.imgur.com/BgxO7aF.png)
 
-## Home page on smartphones
-![home page mobile](http://kwl.me/ss/isq-screenshots/home-page-mobile.png)
+On an iPhone
+------------
+![On an iPhone](http://i.imgur.com/BgxO7aF.png)
 
-## A shortened link on smartphones
-![shortened mobile](http://kwl.me/ss/isq-screenshots/shortened-mobile.png)
-
-## In another language
-![translated](http://kwl.me/ss/isq-screenshots/i18n.png)
-
-_Screenshots represent version 1.5_
+_Screenshots represent version 2.0 beta_
